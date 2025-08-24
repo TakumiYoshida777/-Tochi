@@ -1,0 +1,33 @@
+{
+  "data": {
+    "offset": 0,
+    "total": 4,
+    "restTotal": 2,
+    "dataList": [
+      {
+        "price": "18,900万円",
+        "landarea": "\n\t\t\t\t\t\t\t248.06m2（75.03坪）（登記）\n\t\t\t\t\t\t\t",
+        "location": "宮城県仙台市青葉区八幡１",
+        "land_status": "\n\t\t\t\t\t\t\t古家有り\n\t\t\t\t\t\t\t",
+        "traffic": "expect 99,000,000 yen",
+        "URL": "https://suumo.jp/tochi/__JJ_JJ010FJ100_arz1020z2bsz1030z2ncz197054926.html",
+        "publication_destination": "SUUMO",
+        "property_no": "",
+        "frequency": "3"
+      },
+      {
+        "price": "1億1500万円",
+        "landarea": "\n\t\t\t\t\t\t\t686.99m2（登記）\n\t\t\t\t\t\t\t",
+        "location": "宮城県仙台市太白区根岸町",
+        "land_status": "\n\t\t\t\t\t\t\t古家有り\n\t\t\t\t\t\t\t",
+        "traffic": "expect 115,000,000 yen",
+        "URL": "https://suumo.jp/tochi/__JJ_JJ010FJ100_arz1020z2bsz1030z2ncz197774208.html",
+        "publication_destination": "SUUMO",
+        "property_no": "",
+        "frequency": "3"
+      }
+    ]
+  },
+  "error": "success",
+  "error_Description": "Operation successes."
+}

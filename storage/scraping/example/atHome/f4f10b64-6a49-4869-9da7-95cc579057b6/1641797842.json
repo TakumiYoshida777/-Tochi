@@ -1,0 +1,33 @@
+{
+  "data": {
+    "offset": 4,
+    "total": 6,
+    "restTotal": 0,
+    "dataList": [
+      {
+        "price": "450万円",
+        "traffic": "阿武隈急行 / 南角田駅 徒歩8分",
+        "location": "宮城県角田市角田字牛舘",
+        "landarea": "303.82m²",
+        "land_status": "更地",
+        "URL": "https://www.athome.co.jp/tochi/111111111/?DOWN=1&BKLISTID=001LPC&sref=list_simple",
+        "publication_destination": "atHome",
+        "property_no": "111111111",
+        "frequency": "3"
+      },
+      {
+        "price": "450万円",
+        "traffic": "阿武隈急行 / 南角田駅 徒歩8分",
+        "location": "宮城県角田市角田字牛舘",
+        "landarea": "303.82m²",
+        "land_status": "更地",
+        "URL": "https://www.athome.co.jp/tochi/6974081330/?DOWN=1&BKLISTID=001LPC&sref=list_simple",
+        "publication_destination": "atHome",
+        "property_no": "6974081330",
+        "frequency": "3"
+      }
+    ]
+  },
+  "error": "success",
+  "error_Description": "Operation successes."
+}

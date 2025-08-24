@@ -1,0 +1,10 @@
+
+.tablelike-container {
+    overflow-x: auto;
+
+    @include breakpoint-up( xl ){
+        .tablelike-wrapper {
+            min-width: 1500px;
+        }
+    }
+}

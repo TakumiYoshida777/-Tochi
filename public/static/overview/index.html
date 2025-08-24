@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="ja" dir="ltr">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>トチサーチ</title>
+
+  <!-- Base URL -->
+  <base href="static/overview/" target="_blank">
+
+  <link rel="stylesheet" href="css/reset.css">
+  <script>
+    var d = new Date();
+    var year = d.getFullYear();
+    var month = ((d.getMonth()+1) < 10 ) ? '0' + (d.getMonth()+1) : (d.getMonth()+1);
+    var day = ( d.getDate() < 10 ) ? '0' + d.getDate() : d.getDate();
+    var hour = ( d.getHours() < 10 ) ? '0' + d.getHours() : d.getHours();
+    var min = ( d.getMinutes() < 10 ) ? '0' + d.getMinutes() : d.getMinutes();
+    var sec = ( d.getSeconds() < 10 ) ? '0' + d.getSeconds() : d.getSeconds();
+    document.write(
+    '<link rel="stylesheet" href="css/style.min.css?var=' + year + month + day + hour + min + sec +'" />'
+    );
+  </script>
+</head>
+
+<body>
+  <main class="overview">
+    <div class="top">
+      <div class="right">
+        <img class="pc" src="images/overview/top_back.jpg" alt="">
+        <img class="sp" src="images/overview/top_back_sp.jpg" alt="">
+      </div>
+      <div class="left">
+        <img class="img_logo" src="images/overview/overview_logo.svg" alt="トチサーチ">
+        <p>他社では非公開の情報も多数掲載。<br>宮城県に特化した土地検索サービス。</p>
+        <img class="img_system" src="images/overview/system_image.png" alt="トチサーチ検索画像">
+        <a href="../../signup" class="btn_entry">新規登録</a>
+      </div>
+    </div>
+
+    <div class="feature">
+      <h2 class="title">トチサーチの特徴</h2>
+      <div class="inner">
+        <div class="content">
+          <div class="content_image">
+            <img class="pc" src="images/overview/feature_content1.jpg" alt="ユーザーイメージ1">
+            <img class="sp" src="images/overview/feature_content1_sp.jpg" alt="ユーザーイメージ1">
+            <div class="content_panel">
+              <img class="img_panel" src="images/overview/feature_item1.png" alt="検索イメージ1">
+            </div>
+          </div>
+          <div class="content_text">
+            <div class="sub_title">宮城特化だからできる掲載件数<br>⾮公開の⼟地情報も多数</div>
+            <p class="text">
+              地元不動産の情報を網羅し、宮城県内の土地情報を多数掲載中。<br>また、独自ルートから非公開情報を入手し、どこよりも早く情報をお届けしています。
+            </p>
+          </div>
+        </div>
+        <div class="content">
+          <div class="content_image">
+            <img class="pc" src="images/overview/feature_content2.jpg" alt="ユーザーイメージ2">
+            <img class="sp" src="images/overview/feature_content2_sp.jpg" alt="ユーザーイメージ2">
+            <div class="content_panel">
+              <img class="img_panel" src="images/overview/feature_item2.png" alt="検索イメージ2">
+            </div>
+          </div>
+          <div class="content_text">
+            <div class="sub_title">シンプルかつわかりやすい画⾯<br>地図上から⼟地情報⾒られる</div>
+            <p class="text">
+              ポータルサイトのような重複物件の表示がなく、物件情報がひと目でわかります。<br>また、詳細住所まで確認出来るため、問い合わせの手間がなく、効率的な物件探しが可能です。
+            </p>
+          </div>
+        </div>
+        <div class="content">
+          <div class="content_image">
+            <img class="pc" src="images/overview/feature_content3.jpg" alt="ユーザーイメージ3">
+            <img class="sp" src="images/overview/feature_content3_sp.jpg" alt="ユーザーイメージ1">
+            <div class="content_panel">
+              <img class="img_panel" src="images/overview/feature_item3.png" alt="検索イメージ3">
+            </div>
+          </div>
+          <div class="content_text">
+            <div class="sub_title">気になる市町村を登録しておく<br>だけで新着情報をお知らせ</div>
+            <p class="text">
+              気になるエリアは事前に登録しておき、あとは待つだけ。<br>新着情報をお客様にタイムリーにお届けします。
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="function">
+      <div class="bg_function">
+        <div class="inner">
+          <h2 class="title">トチサーチの機能一覧</h2>
+          <div class="list">
+            <div class="item">
+              <div class="sub_title">
+                <img src="images/overview/num_1.svg" alt="01">
+                <p class="title_text">お気に入り機能</p>
+              </div>
+              <p class="text">
+                気になる物件をとりあえず登録しておき、あとでいつでも見ることが出来る便利機能です。<br>あとでじっくり比較・検討出来ます。
+              </p>
+            </div>
+            <div class="item">
+              <div class="sub_title">
+                <img src="images/overview/num_2.svg" alt="02">
+                <p class="title_text">検索条件の保存</p>
+              </div>
+              <p class="text">
+                一度検索した条件を保存しておき、次に検索するときは、保存した検索条件を利用するだけ。再入力の手間を省くことが出来ます。
+              </p>
+            </div>
+            <div class="item">
+              <div class="sub_title">
+                <img src="images/overview/num_3.svg" alt="03">
+                <p class="title_text">閲覧履歴</p>
+              </div>
+              <p class="text">
+                以前に閲覧した物件をチェックできる機能。「前に見たあの物件がもう一度見たい」というときもすぐに確認でき、探す手間が省けます。
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="pictures">
+
+      <div class="list_picture pc">
+        <ul>
+          <li>
+            <img src="images/overview/picture1.jpg" alt="picture1">
+          </li>
+          <li>
+            <img src="images/overview/picture2.jpg" alt="picture2">
+          </li>
+          <li>
+            <img src="images/overview/picture3.jpg" alt="picture3">
+          </li>
+          <li>
+            <img src="images/overview/picture4.jpg" alt="picture4">
+          </li>
+          <li>
+            <img src="images/overview/picture5.jpg" alt="picture5">
+          </li>
+          <li>
+            <img src="images/overview/picture6.jpg" alt="picture6">
+          </li>
+          <li>
+            <img src="images/overview/picture7.jpg" alt="picture7">
+          </li>
+          <li>
+            <img src="images/overview/picture8.jpg" alt="picture8">
+          </li>
+          <li>
+            <img src="images/overview/picture9.jpg" alt="picture9">
+          </li>
+        </ul>
+        <ul>
+          <li>
+            <img src="images/overview/picture7.jpg" alt="picture7">
+          </li>
+          <li>
+            <img src="images/overview/picture8.jpg" alt="picture8">
+          </li>
+          <li>
+            <img src="images/overview/picture9.jpg" alt="picture9">
+          </li>
+          <li>
+            <img src="images/overview/picture1.jpg" alt="picture1">
+          </li>
+          <li>
+            <img src="images/overview/picture2.jpg" alt="picture2">
+          </li>
+          <li>
+            <img src="images/overview/picture3.jpg" alt="picture3">
+          </li>
+          <li>
+            <img src="images/overview/picture4.jpg" alt="picture4">
+          </li>
+          <li>
+            <img src="images/overview/picture5.jpg" alt="picture5">
+          </li>
+          <li>
+            <img src="images/overview/picture6.jpg" alt="picture6">
+          </li>
+        </ul>
+        <ul>
+          <li>
+            <img src="images/overview/picture4.jpg" alt="picture4">
+          </li>
+          <li>
+            <img src="images/overview/picture5.jpg" alt="picture5">
+          </li>
+          <li>
+            <img src="images/overview/picture6.jpg" alt="picture6">
+          </li>
+          <li>
+            <img src="images/overview/picture7.jpg" alt="picture7">
+          </li>
+          <li>
+            <img src="images/overview/picture8.jpg" alt="picture8">
+          </li>
+          <li>
+            <img src="images/overview/picture9.jpg" alt="picture9">
+          </li>
+          <li>
+            <img src="images/overview/picture1.jpg" alt="picture1">
+          </li>
+          <li>
+            <img src="images/overview/picture2.jpg" alt="picture2">
+          </li>
+          <li>
+            <img src="images/overview/picture3.jpg" alt="picture3">
+          </li>
+        </ul>
+      </div>
+
+      <div class="image_pc">
+        <img src="images/overview/image_pc.png" alt="検索イメージ画像">
+      </div>
+    </div>
+
+    <div class="voices">
+      <h2 class="title">お客様の声</h2>
+      <div class="inner">
+        <div class="list">
+          <div class="voice">
+            <img class="img_voice" src="images/overview/voice1.png" alt="イメージ画像1">
+            <div class="title">子育てや仕事で時間がなくても<br>効率的な物件探しが可能に</div>
+            <p class="text">
+              普段忙しく物件探しに時間をさけないため、エリア登録機能を使っています。他には出ていない情報がいち早く自動的に届くため、効率的に物件探しが出来ています。
+            </p>
+          </div>
+          <div class="voice">
+            <img class="img_voice" src="images/overview/voice2.png" alt="イメージ画像2">
+            <div class="title">充実の物件情報量<br>なのにシンプルで使いやすい</div>
+            <p class="text">
+              宮城県内の情報かつポータルサイトのような重複物件の表示がないため、検索の手間が省けて使いやすいです。県内特化で情報が充実しているのもありがたいです。
+            </p>
+          </div>
+          <div class="voice">
+            <img class="img_voice" src="images/overview/voice3.png" alt="イメージ画像3">
+            <div class="title">非公開物件数が豊富<br>一般公開前の土地が探せる</div>
+            <p class="text">
+              ポータルサイトで気になる土地を問い合わせても、申込がはいっているものばかり…。トチサーチの情報は未公開情報の数が多く、複数の中から気に入った土地を見つけることが出来ました。
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="entry sp_display">
+      <div class="bg_entry">
+        <div class="left">
+          <div class="title">宮城の土地を探してみよう</div>
+          <div class="sub_title">1分でかんたん無料登録！</div>
+          <img class="img_system" src="images/overview/entry_image.png" alt="トチサーチ検索画像">
+          <a href="" class="btn_entry">新規登録</a>
+        </div>
+        <div class="right">
+        </div>
+      </div>
+    </div>
+
+    <div class="links">
+      <a href="https://house-rank.jp/miyagi/" class="btn_link" target="_blank" rel="noopener">
+        <img class="logo" src="images/overview/tateru_logo1.svg" alt="建てるジャーナル">
+        <img class="pic1" src="images/overview/tateru_image1.png" alt="">
+      </a>
+      <a href="https://tateru.info/" class="btn_link" target="_blank" rel="noopener">
+        <img class="logo" src="images/overview/tateru_logo2.svg" alt="建てる窓口">
+        <img class="pic2" src="images/overview/tateru_image2.jpg" alt="">
+      </a>
+    </div>
+
+    <div class="bottom">
+      <div class="inner">
+        <div class="copyright">©トチサーチ. All rights reserved.</div>
+        <a href="https://tochi-s.net/company_information" class="company">運営会社</a>
+      </div>
+    </div>
+
+  </main>
+  <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.6.0/jquery.min.js"></script>
+  <script type="text/javascript" src="js/common.js"></script>
+</body>
+
+</html>

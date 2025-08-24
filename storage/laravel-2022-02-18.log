@@ -1,0 +1,74 @@
+[2022-02-18 10:47:45] local.DEBUG: Api Get Property List Execution Time (FULL) : 2.9535930156708
+[2022-02-18 10:48:22] local.DEBUG: Api Get Property List Execution Time (FULL) : 1.3546330928802
+
+[2022-02-18 10:50:29] local.DEBUG: Api Get Property List Execution Time (Eloquent Town List) : 0.20484590530396
+[2022-02-18 10:52:08] local.DEBUG: Api Get Property List Execution Time (Foreach Town List) : 0.0041110515594482
+[2022-02-18 10:59:25] local.DEBUG: Api Get Property List Execution Time (Get Property List) : 0.29355001449585
+
+[2022-02-18 11:20:35] local.DEBUG: Api Get Property List Execution Time (Get Filtered Property) : 2.2104258537292 second
+[2022-02-18 11:20:47] local.DEBUG: Api Get Property List Execution Time (Get Filtered Property) : 2.453812122345 second
+[2022-02-18 11:20:56] local.DEBUG: Api Get Property List Execution Time (Get Filtered Property) : 1.4313719272614 second
+
+[2022-02-18 11:29:30] local.DEBUG: Api Get Property List Execution Time (store customer search data (auth) : 0.0002739429473877 second
+[2022-02-18 11:29:56] local.DEBUG: Api Get Property List Execution Time (store customer search data (auth) : 1.88350677490235 second
+[2022-02-18 11:30:00] local.DEBUG: Api Get Property List Execution Time (store customer search data (auth) : 1.81198120117195 second
+
+[2022-02-18 11:30:56] local.DEBUG: Api Get Property List Execution Time (FULL with AUTH : 1.88350677490235 second
+[2022-02-18 11:31:02] local.DEBUG: Api Get Property List Execution Time (FULL with AUTH : 2.21729278564455 second
+[2022-02-18 11:31:50] local.DEBUG: Api Get Property List Execution Time (FULL with AUTH) : 2.09808349609385 second
+[2022-02-18 11:32:27] local.DEBUG: Api Get Property List Execution Time (FULL with AUTH) : 2.50339508056645 second
+[2022-02-18 11:32:29] local.DEBUG: Api Get Property List Execution Time (FULL with AUTH) : 1.69277191162115 second
+[2022-02-18 11:34:02] local.DEBUG: Api Get Property List Execution Time (FULL with AUTH) : 1.5918040275574 second
+
+[2022-02-18 11:39:34] local.DEBUG: Api Get Property List Execution Time (Get Town List WITH AUTH) : 0.97238993644714 second
+[2022-02-18 11:41:01] local.DEBUG: Api Get Property List Execution Time (Get Town List NO AUTH) : 1.3401720523834 second
+[2022-02-18 11:42:02] local.DEBUG: Api Get Property List Execution Time (Get Town List NO AUTH) : 1.4098260402679 second
+
+[2022-02-18 12:28:52] local.DEBUG: Api Get Property List Execution Time (Eloquent Town (with Auth) : 0.28959894180298 second
+[2022-02-18 12:28:52] local.DEBUG: Api Get Property List Execution Time (GET LOWEST AND HIGHEST PRICE AND LAND AREA (with Auth) : 0.0039088726043701 second
+[2022-02-18 12:28:52] local.DEBUG: Api Get Property List Execution Time (GET FULL ADDRESS (with Auth) : 0.0056910514831543 second
+[2022-02-18 12:28:52] local.DEBUG: Api Get Property List Execution Time (GET PROPERTY TYPE (with Auth) : 0.00034213066101074 second
+[2022-02-18 12:28:52] local.DEBUG: Api Get Property List Execution Time (GET PROPERTY LIST (with Auth) : 0.34494304656982 second
+[2022-02-18 12:28:53] local.DEBUG: Api Get Property List Execution Time (Get List of location have new property and favorite property. (with Auth) : 0.078678131103516 second
+[2022-02-18 12:28:53] local.DEBUG: Api Get Property List Execution Time (Get Filtered Property (with Auth) : 0.0053091049194336 second
+[2022-02-18 12:28:54] local.DEBUG: Api Get Property List Execution Time (Get Town List (with Auth) : 1.3016428947449 second
+[2022-02-18 12:28:54] local.DEBUG: Api Get Property List Execution Time (FULL) : 2.040050983429 second
+
+[2022-02-18 12:30:25] local.DEBUG: Api Get Property List Execution Time (Eloquent Town (with Auth) : 0.22462701797485 second
+[2022-02-18 12:30:25] local.DEBUG: Api Get Property List Execution Time (GET LOWEST AND HIGHEST PRICE AND LAND AREA (with Auth) : 0.0031609535217285 second
+[2022-02-18 12:30:25] local.DEBUG: Api Get Property List Execution Time (GET FULL ADDRESS (with Auth) : 0.0087149143218994 second
+[2022-02-18 12:30:25] local.DEBUG: Api Get Property List Execution Time (GET PROPERTY TYPE (with Auth) : 0.0003211498260498 second
+[2022-02-18 12:30:26] local.DEBUG: Api Get Property List Execution Time (GET PROPERTY LIST (with Auth) : 0.31556105613708 second
+[2022-02-18 12:30:26] local.DEBUG: Api Get Property List Execution Time (Get List of location have new property and favorite property. (with Auth) : 0.047847032546997 second
+[2022-02-18 12:30:26] local.DEBUG: Api Get Property List Execution Time (Get Filtered Property (with Auth) : 0.0044081211090088 second
+[2022-02-18 12:30:26] local.DEBUG: Api Get Property List Execution Time (Get Town List (with Auth) : 0.84650897979736 second
+[2022-02-18 12:30:26] local.DEBUG: Api Get Property List Execution Time (FULL) : 1.4579038619995 second
+
+[2022-02-18 12:32:16] local.DEBUG: Api Get Property List Execution Time (Eloquent Town (with Auth) : 0.30526399612427 second
+[2022-02-18 12:32:16] local.DEBUG: Api Get Property List Execution Time (GET LOWEST AND HIGHEST PRICE AND LAND AREA (with Auth) : 0.0064001083374023 second
+[2022-02-18 12:32:16] local.DEBUG: Api Get Property List Execution Time (GET FULL ADDRESS (with Auth) : 0.0073230266571045 second
+[2022-02-18 12:32:16] local.DEBUG: Api Get Property List Execution Time (GET PROPERTY TYPE (with Auth) : 0.0003969669342041 second
+[2022-02-18 12:32:17] local.DEBUG: Api Get Property List Execution Time (GET PROPERTY LIST (with Auth) : 0.22523498535156 second
+[2022-02-18 12:32:17] local.DEBUG: Api Get Property List Execution Time (Get List of location have new property and favorite property. (with Auth) : 0.050944089889526 second
+[2022-02-18 12:32:17] local.DEBUG: Api Get Property List Execution Time (Get Filtered Property (with Auth) : 0.0084319114685059 second
+[2022-02-18 12:32:18] local.DEBUG: Api Get Property List Execution Time (Get Town List (with Auth) : 1.5837669372559 second
+[2022-02-18 12:32:18] local.DEBUG: Api Get Property List Execution Time (FULL) : 2.1975059509277 second
+[2022-02-18 12:32:18] local.DEBUG: -------------------------------------------------------------------------------------
+[2022-02-18 12:42:49] local.DEBUG: Api Get Property List Execution Time (Eloquent Town) : 0.1550509929657 second
+[2022-02-18 12:42:49] local.DEBUG: Api Get Property List Execution Time (GET FULL ADDRESS) : 0.0067911148071289 second
+[2022-02-18 12:42:49] local.DEBUG: Api Get Property List Execution Time (GET PROPERTY TYPE) : 0.00023198127746582 second
+[2022-02-18 12:42:50] local.DEBUG: Api Get Property List Execution Time (GET PROPERTY LIST) : 0.16953802108765 second
+[2022-02-18 12:42:50] local.DEBUG: Api Get Property List Execution Time (Get List of location have new property and favorite property) : 0.040032148361206 second
+[2022-02-18 12:42:50] local.DEBUG: Api Get Property List Execution Time (Get Filtered Property) : 0.054579019546509 second
+[2022-02-18 12:42:51] local.DEBUG: Api Get Property List Execution Time (Get Town List) : 1.0247640609741 second
+[2022-02-18 12:42:51] local.DEBUG: Api Get Property List Execution Time (FULL) : 1.4578821659088 second
+[2022-02-18 12:42:51] local.DEBUG: -------------------------------------------------------------------------------------
+[2022-02-18 12:43:09] local.DEBUG: Api Get Property List Execution Time (Eloquent Town) : 0.20187091827393 second
+[2022-02-18 12:43:09] local.DEBUG: Api Get Property List Execution Time (GET FULL ADDRESS) : 0.007051944732666 second
+[2022-02-18 12:43:09] local.DEBUG: Api Get Property List Execution Time (GET PROPERTY TYPE) : 0.00054383277893066 second
+[2022-02-18 12:43:09] local.DEBUG: Api Get Property List Execution Time (GET PROPERTY LIST) : 0.29979991912842 second
+[2022-02-18 12:43:09] local.DEBUG: Api Get Property List Execution Time (Get List of location have new property and favorite property) : 0.056643009185791 second
+[2022-02-18 12:43:09] local.DEBUG: Api Get Property List Execution Time (Get Filtered Property) : 0.085817098617554 second
+[2022-02-18 12:43:11] local.DEBUG: Api Get Property List Execution Time (Get Town List) : 1.1682059764862 second
+[2022-02-18 12:43:11] local.DEBUG: Api Get Property List Execution Time (FULL) : 1.8266870975494 second
+[2022-02-18 12:43:11] local.DEBUG: -------------------------------------------------------------------------------------

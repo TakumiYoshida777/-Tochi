@@ -1,0 +1,35 @@
+<?php
+
+namespace App\Mail;
+
+use Illuminate\Bus\Queueable;
+use Illuminate\Contracts\Queue\ShouldQueue;
+use Illuminate\Mail\Mailable;
+use Illuminate\Queue\SerializesModels;
+
+class CustomerLoginDetail extends Mailable
+{
+    use Queueable, SerializesModels;
+    public $content;
+    /**
+     * Create a new message instance.
+     *
+     * @return void
+     */
+    public function __construct($content)
+    {
+        $this->content = $content;
+    }
+
+    /**
+     * Build the message.
+     *
+     * @return $this
+     */
+    public function build()
+    {
+        return $this->view('mail.customer_login_detail')
+                    ->from('info@tochi-s.net', 'Tochi Search')
+                    ->subject('【トチサーチ】会員登録完了のお知らせ');
+    }
+}

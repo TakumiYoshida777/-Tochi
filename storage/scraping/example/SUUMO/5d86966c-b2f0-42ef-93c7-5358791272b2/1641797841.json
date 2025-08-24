@@ -1,0 +1,35 @@
+{
+  "data": {
+    "offset": 2,
+    "total": 4,
+    "restTotal": 0,
+    "dataList": [
+      {
+        "price": "450万円",
+        "landarea": "\n\t\t\t\t\t\t\t303.82m2（77.56坪）\n\t\t\t\t\t\t\t",
+        "location": "宮城県角田市角田字牛舘",
+        "land_status": "\n\t\t\t\t\t\t\t更地\n\t\t\t\t\t\t\t",
+        "traffic": "ＪＲ仙山線「愛子」バス5分錦ケ丘セントラルハイツ前歩1分",
+        "URL": "https://suumo.jp/tochi/__JJ_JJ010FJ100_arz1020z2bsz1030z2ncz167627598.html",
+        "publication_destination": "SUUMO",
+        "property_no": "",
+        "frequency": "3"
+      },
+      {
+        "price": "3,200万円",
+        "house_layout": "3LDK",
+        "landarea": "140.00m2（73.16坪）（登記）",
+        "housearea": "100.00m2（34.30坪）（登記）",
+        "location": "宮城県仙台市泉区長命ケ丘２丁目",
+        "date_built": "2022年5月",
+        "URL": "https://suumo.jp/ikkodate/__JJ_JJ010FJ100_arz1020z2bsz1020z2ncz196828801.html",
+        "publication_destination": "SUUMO",
+        "property_no": "",
+        "house_type": "new",
+        "frequency": "1"
+      }
+    ]
+  },
+  "error": "success",
+  "error_Description": "Operation successes."
+}

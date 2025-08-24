@@ -1,0 +1,13 @@
+atHome
+- folder 3d3f51ca-f11e-11ec-8ea0-0242ac120002 => 【at Home】oldhouse_high_frequency.json - total 75 data - frequency => high(3) = wednesday
+- folder 527f5904-f11e-11ec-8ea0-0242ac120002 => 【at Home】newhouse_high_frequency.json - total 383 data - frequency => high(1) = monday
+- folder f5949b9e-f11a-11ec-8ea0-0242ac120002 => 【at Home】justland_high_frequency.json - total 607 data - frequency => high(3) = wednesday
+
+suumo
+- folder 7d38e8fe-f11e-11ec-8ea0-0242ac120002 => 【SUUMO】oldhouse_mid_frequency.json - total 213 data - frequency => mid(2) = wednesday
+- folder 83ffb564-f11e-11ec-8ea0-0242ac120002 => 【SUUMO】newhouse_high_frequency.json - total 65 data - frequency => high(2) = tuesday
+- folder d6c4eb8a-f11d-11ec-8ea0-0242ac120002 => 【SUUMO】justland_high_frequency.json - total 779 data - frequency => high(3) = wednesday
+
+
+atHome update (use this to test property updates of property ID 1 and 2)
+- folder 527f5904-f11e-11ec-8ea0-0242ac120002 => 【at Home】newhouse_high_frequency.json - total 383 data - frequency => high(1) = monday

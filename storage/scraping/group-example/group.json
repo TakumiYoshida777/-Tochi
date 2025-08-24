@@ -1,0 +1,60 @@
+{
+  "data": [
+    {
+      "taskGroupId": 2005,
+      "taskGroupName": "MONDAY_ATHOME_TESTING",
+      "taskList": {
+        "data": [
+          {
+            "taskId": "527f5904-f11e-11ec-8ea0-0242ac120002",
+            "taskName": "atHome_newhouse_high_frequency"
+          }
+        ]
+      }
+    },
+    {
+      "taskGroupId": 2006,
+      "taskGroupName": "WEDNESDAY_ATHOME_TESTING",
+      "taskList": {
+        "data": [
+          {
+            "taskId": "3d3f51ca-f11e-11ec-8ea0-0242ac120002",
+            "taskName": "atHome_oldhouse_high_frequency"
+          },
+          {
+            "taskId": "f5949b9e-f11a-11ec-8ea0-0242ac120002",
+            "taskName": "atHome_justland_high_frequency"
+          }
+        ]
+      }
+    },
+    {
+      "taskGroupId": 2007,
+      "taskGroupName": "TUESDAY_SUUMO_TESTING",
+      "taskList": {
+        "data": [
+          {
+            "taskId": "83ffb564-f11e-11ec-8ea0-0242ac120002",
+            "taskName": "Suumo_newhouse_high_frequency"
+          }
+        ]
+      }
+    },
+    {
+      "taskGroupId": 2008,
+      "taskGroupName": "WEDNESDAY_SUUMO_TESTING",
+      "taskList": {
+        "data": [
+          {
+            "taskId": "7d38e8fe-f11e-11ec-8ea0-0242ac120002",
+            "taskName": "Suumo_oldhouse_mid_frequency"
+          },
+          {
+            "taskId": "d6c4eb8a-f11d-11ec-8ea0-0242ac120002",
+            "taskName": "Suumo_justland_high_frequency"
+          }
+        ]
+      }
+    }
+  ]
+}

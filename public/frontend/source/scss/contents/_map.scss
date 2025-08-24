@@ -1,0 +1,434 @@
+// main: ../main.scss
+// --------------------------------------------------------------------------
+
+// --------------------------------------------------------------------------
+// Maps
+// --------------------------------------------------------------------------
+.map-page {
+    position: relative;
+    overflow-x: hidden;
+
+    .map-canvas {
+        width: 100%;
+        height: calc(var(--vh, 1) * 100 - 62px);
+
+        &.map-canvas-not-login {
+            @media screen and (max-width: 992px) {
+                height: calc(var(--vh, 1) * 100 - 130px);
+            }
+        }
+
+        .gmnoprint {
+
+            .gm-style-mtc {
+                display: none !important;
+            }
+        }
+    }
+
+    .btn-filter {
+        position: absolute;
+        z-index: 9;
+        left: 1rem;
+        top: 1rem;
+        @include flexbox;
+        @include align-items(center);
+        @include justify-content(center);
+        padding: .75rem 1rem;
+        background: $baseColor_01;
+        cursor: pointer;
+        border: 0;
+        border-radius: 1.5rem;
+        box-shadow: 0px 3px 6px #00000029;
+        @include transition(.5s all $easeOutExpo);
+
+        &:hover {
+            background: $baseColor_02;
+        }
+
+        .img-filter {
+            width: 1.5rem;
+            margin-right: .5rem;
+        }
+
+        span {
+            font-size: .875rem;
+            font-weight: 700;
+            color: $blackColor_01;
+        }
+    }
+
+    .sidebar-left-map {
+        position: absolute;
+        left: 0;
+        top: 0;
+        right: 0;
+        bottom: 0;
+        z-index: 91;
+
+        .sidebar-overlay {
+            position: absolute;
+            top: 0;
+            left: 0;
+            height: 100%;
+            width: 100%;
+            background: rgba(0, 0, 0, 0.3);
+            cursor: pointer;
+
+            @include animation(fadeIn .4s $easeOutExpo);
+        }
+
+        .content-sidebar {
+            width: 25rem;
+            position: absolute;
+            left: 0;
+            top: 0;
+            background: $baseColor_01;
+            overflow-y: auto;
+            overflow-x: hidden;
+            // padding: .9375rem;
+
+            @include animation-duration(.7s);
+            @include animation-easing($easeOutExpo);
+
+            @include animation-name(sidebarLeftDown);
+
+            @include breakpoint-up(md) {
+                @include animation-name(sidebarLeftEnter);
+            }
+
+            @include breakpoint-up(sm) {
+                bottom: 0;
+            }
+
+            @include breakpoint-down(sm) {
+                width: 100%;
+                height: auto;
+                padding-bottom: 2rem;
+            }
+
+            .btn-icon-close {
+                position: absolute;
+                right: .9375rem;
+                top: .9375rem;
+                display: inline-block;
+
+                img {
+                    width: 1rem;
+                }
+            }
+
+            .form-filter {
+                padding-top: 3rem;
+
+                .label-input {
+                    @include flexbox;
+                    @include align-items(center);
+                    margin-bottom: 1.625rem;
+
+                    .img-icon-label {
+                        width: 1.5rem;
+                        margin-right: 1rem;
+                    }
+
+                    span {
+                        font-size: 1rem;
+                        font-weight: 700;
+                        color: $blackColor_01;
+                    }
+                }
+
+                .input-flag {
+
+                    .form-group {
+                        @include flexbox;
+                        @include align-items(center);
+
+                        .form-label-flag {
+                            position: relative;
+                            width: 100%;
+                            cursor: auto;
+
+                            .form-control {
+                                background: $bg_input;
+                                border: 0;
+                                font-size: 1rem;
+                                font-weight: 400;
+                                padding-left: 3.5rem;
+                                padding-top: .75rem;
+                                padding-bottom: .75rem;
+                                outline: none;
+                                box-shadow: none;
+                                height: auto;
+                                border-radius: .25rem;
+                            }
+
+                            .icon-flag {
+                                position: absolute;
+                                top: 50%;
+                                left: 1rem;
+                                width: 1.5rem;
+                                @include translateY(-50%);
+                            }
+                        }
+
+                        .btn-minus {
+                            position: relative;
+                            display: inline-block;
+                            margin-left: 1rem;
+
+                            img {
+                                width: 1.5rem;
+                            }
+                        }
+                    }
+                }
+
+                .label-with-icon {
+                    @include flexbox;
+                    @include align-items(center);
+                    margin-bottom: 1rem;
+                    cursor: pointer;
+
+                    img {
+                        width: 1.5rem;
+                        margin-right: 5px;
+                    }
+
+                    .text-label {
+                        font-size: 1rem;
+                        font-weight: 700;
+                        color: $blackColor_01;
+                    }
+                }
+
+                select {
+                    &.form-control {
+                        position: relative;
+                        outline: none;
+                        box-shadow: none;
+                        border: none;
+                        height: auto;
+                        padding: 0.75rem 2.5rem 0.75rem 1rem;
+                        font-size: 1rem;
+                        -webkit-appearance: none;
+                        -moz-appearance: none;
+                        appearance: none;
+                    }
+                }
+
+                .fa-chevron-down {
+                    position: absolute;
+                    top: 50%;
+                    right: 2.25rem;
+                    color: $blackColor_02;
+                    @include translateY(-50%);
+                }
+
+                .parsley-errors-list {
+                    position: absolute;
+                    top: 3.75rem;
+                    left: 16px;
+                    width: 80%;
+                    font-size: 12px;
+                }
+
+                .tab {
+                    width: 100%;
+                    color: #000;
+                    overflow: hidden;
+
+                    input {
+                        position: absolute;
+                        opacity: 0;
+                        z-index: -1;
+                    }
+
+                    &-label {
+                        display: flex;
+                        justify-content: space-between;
+                        padding: 1em;
+                        border: 1px #000 solid;
+                        // border-radius: 0.5rem;
+                        font-weight: bold;
+                        cursor: pointer;
+                        margin: 0;
+
+                        &::after {
+                            content: "\276F";
+                            width: 1em;
+                            height: 1em;
+                            text-align: center;
+                            transition: all .35s;
+                        }
+                    }
+
+                    &-content {
+                        max-height: 0;
+                        padding: 0 1em;
+                        transition: all .35s;
+                    }
+
+                    // :checked
+                    input:checked {
+                        +.tab-label {
+                            &::after {
+                                transform: rotate(90deg);
+                            }
+                        }
+
+                        ~.tab-content {
+                            max-height: 100vh;
+                            padding: 1em;
+                            border: 1px #000 solid;
+                            border-top: 0;
+                            // border-radius: 0.5rem;
+                        }
+                    }
+                }
+            }
+        }
+    }
+
+    .map-toast {
+        position: absolute;
+        left: 50%;
+        top: 50%;
+        transform: translate(-50%, -50%);
+        z-index: 90;
+
+        .content-toast {
+            cursor: context-menu;
+            width: 22rem;
+            margin-left: -11rem;
+            opacity: 0.9;
+            margin-top: -12.5px;
+            text-align: center;
+            position: absolute;
+            left: 0;
+            top: 0;
+            background: white;
+            padding: .9375rem;
+        }
+    }
+
+    .form-setting-map {
+        .input-flag {
+
+            .form-group {
+                @include flexbox;
+                @include align-items(center);
+
+                .form-label-flag {
+                    position: relative;
+                    width: 100%;
+
+                    .form-control {
+                        background: $bg_input;
+                        border: 0;
+                        font-size: 1rem;
+                        font-weight: 400;
+                        padding-left: 3.5rem;
+                        padding-top: .75rem;
+                        padding-bottom: .75rem;
+                        outline: none;
+                        box-shadow: none;
+                        height: auto;
+                        border-radius: .25rem;
+                    }
+
+                    .icon-flag {
+                        position: absolute;
+                        top: 50%;
+                        left: 1rem;
+                        width: 1.5rem;
+                        @include translateY(-50%);
+                    }
+                }
+
+                .btn-minus {
+                    position: relative;
+                    display: inline-block;
+                    margin-left: 1rem;
+
+                    img {
+                        width: 1.5rem;
+                    }
+                }
+            }
+        }
+
+        .content-area-fav {
+            position: relative;
+            padding: 1.5rem 1rem;
+            border-radius: .25rem;
+            background: $secondaryColor;
+
+            @include breakpoint-down(md) {
+                padding: 1rem;
+            }
+
+            .parsley-errors-list {
+                position: absolute;
+                top: 3.75rem;
+                left: 0;
+                width: 100%;
+                text-align: center;
+
+                .parsley-required {
+                    font-size: 1rem;
+                    color: $blackColor_02;
+                }
+            }
+
+            .select-required {
+                position: relative;
+                width: 100%;
+
+                option[value=""][disabled] {
+                    color: $blackColor_02;
+                }
+
+                select {
+                    &.form-control {
+                        position: relative;
+                        outline: none;
+                        box-shadow: none;
+                        border: none;
+                        height: auto;
+                        padding: 0.75rem 2.5rem 0.75rem 1rem;
+                        font-size: 1rem;
+                        -webkit-appearance: none;
+                        -moz-appearance: none;
+                        appearance: none;
+                    }
+                }
+
+                .fa-chevron-down {
+                    position: absolute;
+                    top: 50%;
+                    right: 2.25rem;
+                    color: $blackColor_02;
+                    @include translateY(-50%);
+                }
+            }
+
+            .label-with-icon {
+                @include flexbox;
+                @include align-items(center);
+                margin-bottom: 1rem;
+
+                img {
+                    width: 1.5rem;
+                    margin-right: 1rem;
+                }
+
+                .text-label {
+                    font-size: 1rem;
+                    font-weight: 700;
+                    color: $blackColor_01;
+                }
+            }
+        }
+    }
+}

@@ -1,0 +1,29 @@
+// main: ../main.scss
+// --------------------------------------------------------------------------
+
+// --------------------------------------------------------------------------
+// Title component
+// --------------------------------------------------------------------------
+
+// --------------------------------------------------------------------------
+.title-pages{
+    @include flexbox;
+    @include align-items(center);
+    margin-bottom: 1.625rem;
+
+    .icon-title{
+        width: 1.5rem;
+        margin-right: 1rem;
+    }
+    .text-title{
+        font-size: 1.125rem;
+        font-weight:700;
+    }
+}
+
+.label-group-town{
+    font-size: 1rem;
+    color: #303030;
+    font-weight: 700;
+    padding-bottom: 0.75rem;
+}
